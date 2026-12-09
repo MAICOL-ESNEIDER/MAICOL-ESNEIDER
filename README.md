@@ -21,4 +21,4 @@ Kotlin · Java · Python · SQL · Flask · FastAPI · Spring Boot · pandas · 
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/maicol-esneider-posada-callejas-try-everything465) · maicolesneiderposadacallejas@gmail.com
+[LinkedIn](https://www.linkedin.com/in/maicol-esneider-posada-callejas) · maicolesneiderposadacallejas@gmail.com
